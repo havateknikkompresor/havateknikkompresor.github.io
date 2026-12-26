@@ -1,0 +1,428 @@
+{
+  "katalog": "Hava Teknik önceki ürün ve model tabloları. Seri açıklamaları ve örnek görseller Atlas Copco ürün sayfaları ve kataloglarından kontrol edildi. Görsellerin hakları ilgili sahiplerine aittir.",
+  "firma": "https://www.atlascopco.com/tr-tr/compressors/distributor-listesi/hava-teknik-ticaret",
+  "görseller": {
+    "ht-113.webp": {
+      "açıklama": "MD serisi tamburlu kurutucu",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-dryers/desiccant-air-dryers",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/md_dryer2.11"
+    },
+    "ht-123.webp": {
+      "açıklama": "Filtre elemanları",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-filters/dd-pd-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/QD_DD_PD_PLUS__0007435"
+    },
+    "ht-130.webp": {
+      "açıklama": "DD 145⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-filters/dd-pd-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/dd145plus-pack"
+    },
+    "ht-133.webp": {
+      "açıklama": "Yağ filtresi",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-filters/dd-pd-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ac0059810+CTS_025_02_R_Oil+Filter"
+    },
+    "ht-161.webp": {
+      "açıklama": "SD membranlı kurutucu serisi",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-dryers",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/SD+dryer+range+web"
+    },
+    "ht-167.webp": {
+      "açıklama": "DD⁺ ve PD⁺ filtre çifti",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-filters",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/DD35%2B_PD35%2B-1"
+    },
+    "ht-175.webp": {
+      "açıklama": "G 7 VSD FF",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/Air-compressor/rotary-screw-compressor/ga-series",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/G7+VSD+FF_TM_ghost+R_out"
+    },
+    "ht-194.webp": {
+      "açıklama": "LFx, tanklı seri",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/8115410113_LFX1_5_10_TR_20_230_3_50_CE01-X-1"
+    },
+    "ht-203.webp": {
+      "açıklama": "SF scroll ailesi • SF 4⁺ FF iç görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/SF4plusff_packL_ghost_b+zonder+tank_2023"
+    },
+    "ht-206.webp": {
+      "açıklama": "AQ 30 VSD FF, iç görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/AQ30VSDFF_ghost_out"
+    },
+    "ht-209.webp": {
+      "açıklama": "HX 15",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/High+pressure+compressor-HX15"
+    },
+    "ht-212.webp": {
+      "açıklama": "P serisi, yüksek basınç paketi",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/P1+to+P3_+P37_50_front_left_1COPY"
+    },
+    "ht-218.webp": {
+      "açıklama": "ZT 30–50 VSD⁺ kurulumu",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ZT+30-50+VSD%2B+Square"
+    },
+    "ht-22.webp": {
+      "açıklama": "ZR serisi tesisat görünümü",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ZR+cover+square"
+    },
+    "ht-221.webp": {
+      "açıklama": "ZH / ZH⁺ santrifüj ailesi",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ZH+square+webiste"
+    },
+    "ht-227.webp": {
+      "açıklama": "ZHL santrifüj kurulumu",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/zhl8-setup-image09square"
+    },
+    "ht-230.webp": {
+      "açıklama": "ZD yüksek basınç sistemi",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ZD+square"
+    },
+    "ht-248.webp": {
+      "açıklama": "Servis",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/CTS_013_maintenancekit"
+    },
+    "ht-252.webp": {
+      "açıklama": "Atlas Copco servis",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/Service_technician_action_F_AC_10"
+    },
+    "ht-253.webp": {
+      "açıklama": "GA 55",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/3003+-+GA55_cover2022_hires_horizontal_v02"
+    },
+    "ht-256.webp": {
+      "açıklama": "FD VSD, OSC, GA VSD⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/FD+cover+image_horizontal"
+    },
+    "ht-267.webp": {
+      "açıklama": "GA 30 VSDˢ",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-vsds-series",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/GA+30+VSDs+1000x1000"
+    },
+    "ht-268.webp": {
+      "açıklama": "GA 22⁺ FF",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-vsds-series",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/GA22%2BFF_pack_L-1"
+    },
+    "ht-269.webp": {
+      "açıklama": "GA 22 VSD FF ve GA 26 VSD",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-vsds-series",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/GA22VSDFF_GA26VSD_group"
+    },
+    "ht-270.webp": {
+      "açıklama": "GA VSDˢ",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-vsds-series",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/3006+-+VSDs+cover2021_horizontal_v01"
+    },
+    "ht-274.webp": {
+      "açıklama": "LE 7-270",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/piston-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/LE+7-270+oil+lubricated+piston+compressor+-+Original"
+    },
+    "ht-280.webp": {
+      "açıklama": "Automan AF",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/piston-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/AF20E24M_1"
+    },
+    "ht-297.webp": {
+      "açıklama": "DD⁺ / PD⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-filters/coalescing",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/DD35%2B_PD35%2B"
+    },
+    "ht-300.webp": {
+      "açıklama": "UD⁺ filtre ve bağlantı grubu",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-filters/coalescing",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/20210728-allpr"
+    },
+    "ht-308.webp": {
+      "açıklama": "QD 145⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-filters/qd-plus-qdt-oil-vapor-filter",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/qd145plus-pack-l"
+    },
+    "ht-319.webp": {
+      "açıklama": "Servis",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/oil-lubricated-screw-compressor-ga-180-315-vsd-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/CTS_3036_PPT_4_3"
+    },
+    "ht-323.webp": {
+      "açıklama": "OGP 6⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/oxygen-generators",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/OGP6plus_pack+L+1_1600x1600"
+    },
+    "ht-326.webp": {
+      "açıklama": "OGP 25, iç görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/oxygen-generators",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/OGP25-packshotghost"
+    },
+    "ht-336.webp": {
+      "açıklama": "NGP 25",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/nitrogen-generators",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/NGP25_pack_front_2021_1600x1600"
+    },
+    "ht-348.webp": {
+      "açıklama": "NGM⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/nitrogen-generators",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/NGM7plus_GhostR_1600x1600"
+    },
+    "ht-351.webp": {
+      "açıklama": "NGMs 3",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/nitrogen-generators",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/NGMs3_pack11"
+    },
+    "ht-373.webp": {
+      "açıklama": "G 2–7 VSD",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/g2-7vsd",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/G+range+groupshot_pack+L_2023"
+    },
+    "ht-375.webp": {
+      "açıklama": "XD⁺ kurutucu ve ZH kompresör",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-dryers/desiccant-air-dryers/bd-plus-cd-plus-xd-plus-twin-tower-dessicant-dryers",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ZH+XD%2B+installation+square"
+    },
+    "ht-381.webp": {
+      "açıklama": "LZ 10, tanklı model",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/lz-premium",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/LZ10TM_packR_out"
+    },
+    "ht-396.webp": {
+      "açıklama": "SF 8⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/sf-and-sf-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/SF8plus_packR_B_2023"
+    },
+    "ht-398.webp": {
+      "açıklama": "SF ailesi • SF 4⁺ FF iç görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/sf-and-sf-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/SF4plusff_packL_ghost_b_2023"
+    },
+    "ht-409.webp": {
+      "açıklama": "F 60, iç görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-dryers/refrigerant-air-dryers",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/F60_PackL_ghost"
+    },
+    "ht-43.webp": {
+      "açıklama": "Yedek parça seti",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/Compressor+Service+Kits+with+spare+parts"
+    },
+    "ht-452.webp": {
+      "açıklama": "LF 3-10",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/lf-industrial-piston",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/8115430035_LF3-10_10CV_TM_90_400_3_50_CE0000"
+    },
+    "ht-453.webp": {
+      "açıklama": "Kompresör bakımı",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/lf-industrial-piston",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/Service_technician_action_M_AC_03_square"
+    },
+    "ht-460.webp": {
+      "açıklama": "Elektronikon",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/high-pressure-reciprocating-air-compressor-p",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/mk5_touch_edit"
+    },
+    "ht-464.webp": {
+      "açıklama": "ZE 6 VSD",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/low-pressure-screw-compressor-ze-za-vsd",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ZE+6+right+view"
+    },
+    "ht-466.webp": {
+      "açıklama": "Vida rotorları",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/low-pressure-screw-compressor-ze-za-vsd",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/blackscrew456"
+    },
+    "ht-477.webp": {
+      "açıklama": "ZH / ZH⁺ santrifüj tesisatı",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/centrifugal-compressor-zh-zhplus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/125_ZH_SETUP_CAM_004_L_300dpi"
+    },
+    "ht-484.webp": {
+      "açıklama": "GA 45⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-37-45-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ga45%2B"
+    },
+    "ht-509.webp": {
+      "açıklama": "LT 40-40",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/piston-compressor/industrial-piston-compressor-high-pressure/lt-industrial",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/LT40-40_front"
+    },
+    "ht-514.webp": {
+      "açıklama": "Automan AC 50",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/piston-compressor/professional-piston-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ac50e270t_1"
+    },
+    "ht-536.webp": {
+      "açıklama": "ZP 55 VSD",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/zp-pet-bottle-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/HP-Compressor-ZP-55-VSD"
+    },
+    "ht-537.webp": {
+      "açıklama": "NEOS",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/zp-pet-bottle-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/NEOS"
+    },
+    "ht-542.webp": {
+      "açıklama": "LFx Dental, tanklı paket",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/lfxd-dental",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/LFx_Dent_50l-1"
+    },
+    "ht-543.webp": {
+      "açıklama": "GA 55 FF",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-screw-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/GA55FF_Hero+R_2022"
+    },
+    "ht-544.webp": {
+      "açıklama": "GA 55 FF",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-screw-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/GA55FF_Ghost+R_2022"
+    },
+    "ht-553.webp": {
+      "açıklama": "LS / LP dökme demir serisi",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ls-lp-cast-iron",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/LS-LP_01-1"
+    },
+    "ht-555.webp": {
+      "açıklama": "G 18 FF, iç görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/g-series-oil-lubricated",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/G18FF_ghost+R_in_2021"
+    },
+    "ht-557.webp": {
+      "açıklama": "GR 110–200 serisi",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/two-stage-compressor-gr-110-200",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/GR"
+    },
+    "ht-561.webp": {
+      "açıklama": "HX / HN-15 kompresör grubu",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/oil-free-air-compressors/reciprocating-piston-compressors-hx-hn-15",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/HXHN"
+    },
+    "ht-572.webp": {
+      "açıklama": "MDG 1050",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-dryers/desiccant-air-dryers/mdg-md-nd-rotary-drum-dryers",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/MDG+1050"
+    },
+    "ht-573.webp": {
+      "açıklama": "GA 37 VSD⁺ FF",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-vsd-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/ga-37-vsd-plus-ff-pack-r"
+    },
+    "ht-574.webp": {
+      "açıklama": "GA VSD iç görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-vsd-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/G26VSDFF_ghost_R_out_v01_in"
+    },
+    "ht-575.webp": {
+      "açıklama": "G VSD",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor/rotary-screw-compressor/ga-vsd-plus",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/G45_VSD_Cover_Landscape"
+    },
+    "ht-58.webp": {
+      "açıklama": "OSC 170",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/OSC+170_PackL"
+    },
+    "ht-581.webp": {
+      "açıklama": "FD VSD Green",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-dryers/refrigerant-air-dryers/fd-refrigerated-air-dryers",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/FD+Green+Front"
+    },
+    "ht-583.webp": {
+      "açıklama": "FX serisi",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-dryers/refrigerant-air-dryers/fx-industrial",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/2009FXgroup_3C"
+    },
+    "ht-584.webp": {
+      "açıklama": "FX 8",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-dryers/refrigerant-air-dryers/fx-industrial",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/FX8pack_39F"
+    },
+    "ht-586.webp": {
+      "açıklama": "HTA yüksek basınç tankı • örnek görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/compressed-air-ancillaries/air-receivers/hta-high-pressure",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/Tanque+de+aire+de+alta+presi%C3%B3n"
+    },
+    "ht-6.webp": {
+      "açıklama": "MAS 250, kabinsiz görünüm",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/marine-compressors",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/MAS250+packL+rear"
+    },
+    "ht-616.webp": {
+      "açıklama": "BD 970",
+      "sayfa": "https://www.atlascopco.com/en-us/compressors/products/air-dryers/desiccant-air-dryers/ad-bd-cd",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/BD970+front+%281%29"
+    },
+    "ht-73.webp": {
+      "açıklama": "NGP 70⁺",
+      "sayfa": "https://www.atlascopco.com/tr-tr/compressors/products/air-compressor",
+      "üretici_görseli": "https://atlascopco.scene7.com/is/image/atlascopco/Cover+NGP70%2B_2023_Max+%281%29"
+    },
+    "ht-ad.webp": {
+      "açıklama": "AD serisi, ısıtıcılı çift kule",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ad-bc-cd-series/2935758713%20CD%20AD%20BD%20leaflet%20TR_LR.pdf",
+      "sayfa": 7
+    },
+    "ht-cd.webp": {
+      "açıklama": "CD serisi, ısıtıcısız çift kule",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/oil-free-air/documents/ad-bc-cd-series/2935758713%20CD%20AD%20BD%20leaflet%20TR_LR.pdf",
+      "sayfa": 6
+    },
+    "ht-dukkan.webp": {
+      "açıklama": "Hava Teknik Ticaret, Kepez",
+      "kaynak": "Hava Teknik • önceki site görseli"
+    },
+    "ht-ewd.webp": {
+      "açıklama": "EWD elektronik tahliye",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/condensate-managment/ewd---wd/Condensate-Accessories_English.pdf",
+      "sayfa": 5
+    },
+    "ht-gx.webp": {
+      "açıklama": "GX 2–5 serisi",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/gx2-11/GX_2-11_Sales_Leaflet_EN_Pune_9096324092.pdf",
+      "sayfa": 3
+    },
+    "ht-ic.webp": {
+      "açıklama": "Açık kabin, soğutma ve motor",
+      "kaynak": "Hava Teknik • önceki site görseli"
+    },
+    "ht-lb.webp": {
+      "açıklama": "LB booster grubu",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/compressors/le-lt-lf-lb/LE-LT-LF-LB_antwerp_leaflet_EN_2935084649.pdf",
+      "sayfa": 4
+    },
+    "ht-lfs.webp": {
+      "açıklama": "LF / LT kapalı kabin ailesi",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/air-and-gas-compressors/piston-compressors-%28range%29/LT-LF-LTB-leaflet-EN.pdf",
+      "sayfa": 2
+    },
+    "ht-nd.webp": {
+      "açıklama": "ND serisi tamburlu kurutucu",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/CT%20Catalogue_Full.pdf",
+      "sayfa": 136
+    },
+    "ht-vida.webp": {
+      "açıklama": "Açık kabin ve hava hattı",
+      "kaynak": "Hava Teknik • önceki site görseli"
+    },
+    "ht-wd.webp": {
+      "açıklama": "WD 80 otomatik tahliye",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/leaflets/condensate-managment/ewd---wd/Condensate-Accessories_English.pdf",
+      "sayfa": 5
+    },
+    "ht-za.webp": {
+      "açıklama": "ZE / ZA düşük basınç ailesi",
+      "belge": "https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/industrial-air/documents/brochures/CT%20Catalogue_Full.pdf",
+      "sayfa": 85
+    }
+  }
+}
