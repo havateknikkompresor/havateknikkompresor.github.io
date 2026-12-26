@@ -36,7 +36,8 @@ const slides=[
  ['İhtiyaca uygun','kompresör.','Hattınızın ihtiyaç duyduğu debi ve basınca göre vidalı kompresörleri karşılaştırın.','Model bul','finder','GA 55 FF','GA'],
  ['Üretime yakın','teknik destek.','Periyodik bakımdan arıza takibine, basınçlı hava sisteminiz için yerinde servis desteği.','Servis talebi','servis','Teknik servis','']
 ];
-let sn=0,playing=!reduced,visibleHero=true,tick=0,t0=performance.now(),finger;
+const slideDuration=5500;
+let sn=0,visibleHero=true,tick=0,t0=performance.now();
 const shots=all('.scene img');
 function slide(n){
  sn=(n+slides.length)%slides.length;tick=0;
@@ -49,18 +50,9 @@ function slide(n){
  if(!reduced)copy.animate([{transform:'translateY(9px)',opacity:.3},{transform:'none',opacity:1}],{duration:470,easing:'ease-out'});
  $('counter').textContent='0'+(sn+1);$('tag').textContent=tag;
 }
-function playState(){
- $('pause').innerHTML=icon(playing?'pause':'play');
- $('pause').setAttribute('aria-label',playing?'Slaytları duraklat':'Slaytları oynat');
- document.querySelector('.progress b').style.transform='scaleX('+(playing?tick/10000:1)+')';
-}
-$('next').onclick=()=>slide(sn+1);$('prev').onclick=()=>slide(sn-1);
-$('pause').onclick=()=>{playing=!playing;playState()};
 $('spot').onclick=()=>{let k=slides[sn][6];if(k)showProduct(k,k==='VSDs'?'GA 30 VSDs':'GA 55');else scrollToId('servis')};
-$('hero').addEventListener('touchstart',e=>{finger=e.touches[0]},{passive:true});
-$('hero').addEventListener('touchend',e=>{if(!finger)return;let t=e.changedTouches[0],dx=finger.clientX-t.clientX;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(t.clientY-finger.clientY)*1.6)slide(sn+Math.sign(dx));finger=null},{passive:true});
 new IntersectionObserver(([e])=>visibleHero=e.isIntersecting).observe($('hero'));
-playState();
+
 const data=new Map(series.map(g=>[g.key,g]));
 const display=k=>({'VSDs':'GA VSDˢ','VSD+':'GA VSD⁺',VSD:'G / GA VSD'}[k]||k);
 const models=k=>Object.hasOwn(screw,k)?screw[k].map(m=>m[0]):Object.keys(other[k]||{});
@@ -146,19 +138,72 @@ function screwTable(k,m){
  const headings=['Basınç<br>bar(g)','FAD '+(v?'min – maks.':'')+'<br>l/sn','FAD<br>m³/dk','Ses<br>dB(A)'];
  return pairs(stats,'detailStats')+table(headings,rows.map(r=>[tr(r[0]),tr(r[1])+(v?' – '+tr(r[2]):''),flowText(k,r),r[3]||n||'—']))+'<p class="note">FAD, serbest hava verimidir. m³/dk değerleri katalogdaki l/sn değerlerinden dönüştürülmüştür. Çizgi, ilgili değerin belirtilmediğini gösterir.</p>';
 }
+const amountOf=str=>parseFloat(String(str).replace(',','.'));
+function accessories(k,m,r){
+ const p=+screwRow(k,m)[1],bar=+r[0],litresPerSecond=+r[isVar(k)?2:1];
+ const dry=['FX','F','FD'].flatMap(key=>Object.entries(other[key]).map(([name,[d]])=>({
+  key,name,ls:amountOf(d['Giriş debisi']),limit:amountOf(d['Azami giriş basıncı'])
+ }))).filter(d=>d.ls>=litresPerSecond&&d.limit>=bar).sort((a,b)=>a.ls-b.ls)[0];
+ const hourly=Math.round(litresPerSecond*3600);
+ if(p>45)return {dry,hourly,bar};
+ const litres=Math.ceil(hourly/60/7);
+ const tank=Object.entries(other['Hava tankı']).map(([name,[d]])=>({
+  key:'Hava tankı',name,size:amountOf(d['Hacim']),limit:amountOf(d['Basınç'])
+ })).filter(t=>t.size>=litres&&t.limit>=bar).sort((a,b)=>a.size-b.size||a.limit-b.limit)[0];
+ return {dry,hourly,bar,litres,tank};
+}
+function equipment(k,m,target,choice,remember,refresh){
+ const root=$('kit'),[,power,,,,,rows]=screwRow(k,m);
+ let current=rows.find(r=>+r[0]>=target)||rows[rows.length-1];
+ const show=()=>{
+  remember(choice,+current[0]);
+  if(choice==='no'){
+   root.innerHTML='<button class="kitLink" id="kitYes">Kurutucu ve tank seçeneklerini göster '+icon('arrow')+'</button>';
+  }else if(choice==='ask'){
+   root.innerHTML='<div class="kitAsk"><strong>'+esc(m)+' için kurutucu ve hava tankı önerisi ister misiniz?</strong><div class="modalActions"><button id="kitYes" class="btn primary">Evet, göster '+icon('arrow')+'</button><button id="kitNo" class="btn outline">Hayır</button></div></div>';
+  }else{
+   const {dry,hourly,bar,litres,tank}=accessories(k,m,current);
+   const desc=m+' · '+tr(power)+' kW · '+tr(bar)+' bar(g)';
+   const card=(title,item,key,id,sub)=>{
+    const g=data.get(key),[pic,alt]=modelImage(g,item?.name||'');
+    return '<button class="kitCard" id="'+id+'"><span class="thumb">'+photo(pic,alt)+'</span><span><small>'+title+'</small><b>'+esc(item?.name||'İletişime geçin')+'</b><span>'+sub+'</span></span>'+icon(item?'arrow':'up')+'</button>';
+   };
+   const tankNote=litres?(tank?'Hesaplanan hacim '+tr(litres)+' L':'Hesap sonucu '+tr(litres)+' L · Katalog dışı'):'45 kW üzeri için özel seçim';
+   root.innerHTML='<div class="kitHead"><div><small>SİSTEM ÖNERİSİ</small><strong>'+esc(m)+' · '+tr(power)+' kW</strong><p class="note">Azami debi '+tr(hourly/60000,3)+' m³/dk · '+tr(hourly)+' L/saat</p></div>'+
+    '<label>Katalog basıncı<select id="kitPressure">'+rows.map((r,i)=>'<option value="'+i+'" '+(current===r?'selected':'')+'>'+tr(r[0])+' bar(g)</option>').join('')+'</select></label></div>'+
+    '<div class="kitGrid">'+card('Soğutmalı kurutucu',dry,dry?.key||'FD','kitDry',dry?'Nominal '+tr(dry.ls*.06)+' m³/dk · En çok '+tr(dry.limit)+' bar(g)':'Kapasiteyi birlikte belirleyelim')+
+    card('Hava tankı',tank,'Hava tankı','kitTank',tankNote)+'</div>'+
+    '<p class="note">'+(litres?'Dakikalık üretim '+tr(hourly/60)+' L ÷ 7 ≈ '+tr(litres)+' L. ':'')+'Ön seçimdir. Kurutucu için giriş ve ortam sıcaklığı ile çiğlenme noktasını, tank için tüketim profilini ve azami sistem basıncını teyit edin.</p>'+
+    '<div class="modalActions kitFoot"><button class="kitLink" id="kitNo">Yalnızca kompresörü göster</button><button id="kitQuote" class="btn primary">Sistem için teklif al '+icon('up')+'</button></div>';
+   $('kitPressure').onchange=e=>{current=rows[+e.target.value];show();$('kitPressure').focus({preventScroll:true})};
+   const open=(item,subject)=>{
+    if(!item){quote(desc+' · '+subject+' seçimi','Teknik bilgi');return}
+    const y=dia.scrollTop;
+    showProduct(item.key,item.name,()=>{refresh();dia.scrollTop=y});
+   };
+   $('kitDry').onclick=()=>open(dry,'Kurutucu');
+   $('kitTank').onclick=()=>open(tank,'Hava tankı');
+   $('kitQuote').onclick=()=>quote(desc+' + '+(dry?.name||'kurutucu seçimi')+' + '+(tank?'tank '+tank.name:'tank seçimi için destek'));
+  }
+  if($('kitYes'))$('kitYes').onclick=()=>{choice='yes';show();$('kitPressure').focus({preventScroll:true});root.scrollIntoView({block:'nearest'})};
+  if($('kitNo'))$('kitNo').onclick=()=>{choice='no';show();$('kitYes').focus({preventScroll:true})};
+ };
+ show();
+}
+
 const picked=[];
 function barUI(){
  $('compareBar').hidden=!picked.length;
  $('picked').textContent=picked.length+' model seçildi';$('compare').disabled=picked.length<2;
 }
 $('clear').onclick=()=>{picked.length=0;barUI()};
-function showProduct(k,initial='',prev=null,variant=0){
+function showProduct(k,initial='',prev=null,variant=0,target=0,choice='ask'){
  const g=data.get(k),names=models(k);let m=names.includes(initial)?initial:(names[0]||''),v=variant;
- function refresh(){showProduct(k,m,prev,v)}
- openBox(g.cat,'<div class="overview"><figure><button class="productPhoto" id="zoom" aria-label="Görseli büyüt"></button><figcaption id="caption"></figcaption></figure><div><h2 id="dlgTitle">'+label(k)+'</h2><h3>'+g.title+'</h3><p class="lead">'+g.desc+'</p><div id="choose"></div></div></div><div id="details"></div><p class="tip">'+g.tip+'</p><p class="note">Görsel seri örneğidir. Teknik değerler donanım, üretim yılı ve çalışma koşullarına göre değişebilir. Sipariş öncesinde model koduyla teyit edin.</p><div id="modalActions" class="modalActions"></div>',prev);
+ function refresh(){showProduct(k,m,prev,v,target,choice)}
+ openBox(g.cat,'<div class="overview"><figure><button class="productPhoto" id="zoom" aria-label="Görseli büyüt"></button><figcaption id="caption"></figcaption></figure><div><h2 id="dlgTitle">'+label(k)+'</h2><h3>'+g.title+'</h3><p class="lead">'+g.desc+'</p><div id="choose"></div></div></div><div id="kit"></div><div id="details"></div><p class="tip">'+g.tip+'</p><p class="note">Görsel seri örneğidir. Teknik değerler donanım, üretim yılı ve çalışma koşullarına göre değişebilir. Sipariş öncesinde model koduyla teyit edin.</p><div id="modalActions" class="modalActions"></div>',prev);
  if(names.length){
   $('choose').innerHTML='<label class="field">Model seçin<select id="model">'+options(names,m)+'</select></label><div id="variants"></div><button id="add" class="compareBtn line"></button>';
-  $('model').onchange=()=>{m=$('model').value;v=0;detail()};
+  $('model').onchange=()=>{m=$('model').value;v=0;choice='ask';detail()};
  }
  function detail(){
   const [pic,caption]=modelImage(g,m);
@@ -178,6 +223,7 @@ function showProduct(k,initial='',prev=null,variant=0){
    $('add').innerHTML=icon(idx<0?'plus':'check')+(idx>=0?'Karşılaştırmadan çıkar':picked.length>=3?'En fazla 3 model':'Karşılaştırmaya ekle');
    $('add').onclick=()=>{if(idx>=0)picked.splice(idx,1);else if(picked.length<3)picked.push({k,m,v,pic,caption});barUI();detail()};
   }
+  if(screw[k])equipment(k,m,target,choice,(next,b)=>{choice=next;target=b},refresh);
   $('modalActions').innerHTML=(picked.length>=2?'<button class="btn outline" id="cmpNow">Karşılaştır ('+picked.length+')</button>':'')+'<button class="btn primary" id="ask">'+(m?'Teklif al':'Teknik bilgi iste')+icon('arrow')+'</button>';
   if($('cmpNow'))$('cmpNow').onclick=()=>comparison(refresh);
   $('ask').onclick=()=>quote('Atlas Copco '+(m||label(k))+(other[k]?.[m]?.length>1?' · Katalog seçeneği '+(v+1):''),m?'Fiyat teklifi':'Teknik bilgi');
@@ -221,7 +267,10 @@ function finder(bar=8,q='3,5',drive='all'){
    const [pic,capt]=modelImage(data.get(k),m);
    return '<button class="row" data-match="'+i+'"><span class="thumb">'+photo(pic,capt,true)+'</span><span><b>'+esc(m)+' · '+tr(p)+' kW</b><small>'+tr(r[0])+' bar(g) · '+flowText(k,r)+' m³/dk</small></span>'+icon('arrow')+'</button>'
   }).join('');
-  all('[data-match]').forEach((b,i)=>b.onclick=()=>{const {k,m}=res[i];const y=dia.scrollTop;showProduct(k,m,()=>{finder(bp,fr,dr);dia.scrollTop=y})});
+  all('[data-match]').forEach((b,i)=>b.onclick=()=>{const {k,m,r}=res[i];const y=dia.scrollTop;showProduct(k,m,()=>{finder(bp,fr,dr);dia.scrollTop=y},0,+r[0]);
+   const edge=$('kit').getBoundingClientRect().bottom-dia.getBoundingClientRect().bottom;
+   if(edge>0)dia.scrollTop=edge+14;
+  });
  }
  $('criteria').onsubmit=e=>{e.preventDefault();refresh()};$('criteria').oninput=refresh;refresh();
 }
@@ -318,9 +367,9 @@ const progressEl=document.querySelector('.progress b');
 function frame(time){
  const dt=Math.min(100,Math.max(0,time-t0));t0=time;
  if(!document.hidden&&!dia.open){
-  if(visibleHero&&playing){
-   tick+=dt;if(tick>=10000)slide(sn+1);
-   progressEl.style.transform='scaleX('+(tick/10000)+')';
+  if(visibleHero){
+   tick+=dt;if(tick>=slideDuration)slide(sn+1);
+   progressEl.style.transform='scaleX('+(tick/slideDuration)+')';
   }
   if(seen&&!paused){step(dt/1000);if(time-lastPaint>100){paint();lastPaint=time}}
  }
