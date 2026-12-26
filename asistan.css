@@ -1,0 +1,58 @@
+#htLaunch,#htChat{--edge:max(16px,env(safe-area-inset-bottom));position:fixed;right:clamp(14px,2vw,32px);bottom:var(--edge);z-index:16}
+#htLaunch{display:flex;align-items:center;justify-content:center;gap:10px;background:#08283d;color:white;border-radius:40px;box-shadow:0 5px 22px #061e3638,0 0 0 1px #ffffff40;padding:8px 18px 8px 8px;font-size:14px;font-weight:800;transition:transform .25s}
+#htLaunch:hover{transform:translateY(-3px)}
+#htLaunch:after{content:'';inset:0;border:2px solid #0ed3ed;position:absolute;pointer-events:none;border-radius:inherit;animation:htRing 2.6s ease-out 3}
+@keyframes htRing{0%{opacity:.7}80%,100%{transform:scale(1.12,1.24);opacity:0}}
+.htMark{display:grid;place-items:center;background:linear-gradient(140deg,#9bf9ff,#20cedd);border-radius:50%;width:38px;height:38px;color:#06354c;flex:none}
+.htMark svg{width:26px;height:26px}
+body:has(#compareBar:not([hidden])) #htLaunch{bottom:calc(var(--edge) + 75px)}
+#htChat{width:min(414px,calc(100vw - 28px));height:min(685px,calc(100dvh - 36px));inset:auto clamp(14px,2vw,32px) var(--edge) auto;max-height:none;margin:0;border:0;color:var(--ink);background:white;overflow:hidden;border-radius:22px;box-shadow:0 15px 80px #061e364a;font-size:14px}
+#htChat[open]{display:flex;flex-direction:column}
+#htChat::backdrop{background:#031a2b40;backdrop-filter:none}
+#htChat *{box-sizing:border-box}
+.htTop{display:flex;align-items:center;gap:11px;padding:17px 14px 17px 18px;background:linear-gradient(110deg,#08263d,#005477);color:white}
+.htTop h2{font-size:18px;letter-spacing:-.6px;margin:0;color:white}
+.htTop small{color:#c1e4eb;font-size:12px}
+.htTop div{flex:1}
+#htChat .htIcon{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:50%}
+.htTop .htIcon:hover{background:#ffffff22}
+#htFeed{padding:18px 16px;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;background:#f3f7f9;scrollbar-width:thin;overflow-wrap:anywhere}
+.htReply,.htMine{white-space:pre-line;line-height:1.52;max-width:95%;width:fit-content;padding:12px 14px;border-radius:15px 15px 15px 4px;background:#fff;border:1px solid #dbe7ec}
+.htMine{margin:17px 0 12px auto;border:none;background:#006a8a;color:#fff;border-radius:15px 15px 4px 15px}
+.htReply+.htReply{margin-top:12px}
+.htReply a{display:block;color:#016780;font-weight:750;font-size:12px;text-decoration:underline;text-underline-offset:3px;margin-top:8px}
+.htChoices{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.htChoices button,.htChoices a{background:#fff;border:1px solid #bfdbe4;color:#005d77;padding:9px 12px;border-radius:12px;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.htChoices button:hover,.htChoices a:hover{border-color:#078da9;background:#e8fbfd}
+.htChoices .htGo{background:#083950;color:white;border-color:#083950}
+.htChoices .htGo:hover{background:#005570}
+.htChoices.htStart{display:grid;grid-template-columns:1fr 1fr}
+.htStart button{flex-direction:column;align-items:flex-start;justify-content:start;min-height:80px;text-align:left}
+.htStart button i{color:#007d99;font-size:16px}
+.htItem{border:1px solid #d2e3e9;width:100%;display:flex;align-items:center;gap:10px;margin:9px 0 0;padding:9px;border-radius:13px;background:white;text-align:left}
+.htItem:hover{border-color:var(--teal)}
+.htItem img{width:58px;height:60px;object-fit:contain;flex:none;background:#eef6fa;border-radius:8px}
+.htItem span{flex:1;min-width:0}
+.htItem b,.htItem small{display:block}
+.htItem small{color:var(--gray);font-size:12px}
+.htItem i{color:var(--teal)}
+#htBottom{padding:10px 12px max(11px,env(safe-area-inset-bottom));border-top:1px solid var(--rule)}
+#htSend{display:flex;align-items:center;border:1px solid #c3d9e2;border-radius:15px;padding:5px;gap:5px}
+#htSend:focus-within{border-color:var(--teal);box-shadow:0 0 0 2px #0092ac15}
+#htText{flex:1;min-width:0;resize:none;border:0;outline:0;font-size:16px;line-height:22px;background:transparent;padding:6px 0;max-height:90px;scroll-padding:0}
+#htText::placeholder{font-size:14px;color:#617786}
+#htSubmit{background:var(--blue);color:white}
+#htPhoto{color:var(--teal)}
+#htBottom p{color:#506a79;text-align:center;font-size:11px;margin:8px 0 0}
+#htCamera{display:none}
+#htStatus:not(:empty){padding:4px 6px 10px;color:#006b87;font-size:13px;font-weight:700}
+#htChat button:disabled{opacity:.5;cursor:default}
+#htFeed .htHint{font-size:12px;color:#516877;padding:12px 3px 0}
+@media(max-width:660px){
+ #htChat{border-radius:18px 18px 0 0;width:100%;height:min(96dvh,780px);right:0;bottom:0}
+ #htLaunch{padding:6px 13px 6px 6px;gap:7px;font-size:13px}
+ .htTop{padding:13px}
+ #htFeed{padding:14px}
+}
+@media(prefers-reduced-motion:reduce){#htLaunch:after{animation:none;border:none}}
+@media(max-width:700px){#htLaunch.htSmall{padding:5px}#htLaunch.htSmall span+span{display:none}}
